@@ -1,3 +1,5 @@
+[English](README.md) | **简体中文**
+
 # Git 网页全屏应用
 
 将 Git 网站打包成 APK，可在 App 内直接访问。
