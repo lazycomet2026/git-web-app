@@ -8,6 +8,12 @@
 - **内置翻译**：网页内容可翻译，由 B 站模型提供翻译能力
 - **本地保存登录状态**：Cookie 保存在本机，登录状态持久保留，无需重复登录
 
+
+## 效果预览
+
+| 未翻译 | 翻译后 |
+|--------|--------|
+| ![未翻译](https://github.com/lazycomet2026/git-web-app/releases/download/v1.0.0/screenshot-before.png) | ![翻译后](https://github.com/lazycomet2026/git-web-app/releases/download/v1.0.0/screenshot-after.png) |
 ## 下载安装
 
 从 Release 下载 APK，安装后打开即可使用。
