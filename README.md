@@ -8,6 +8,11 @@ Package Git websites into an APK for in-app access.
 - **Built-in translation**: translate page content, powered by the Bilibili model
 - **Local login persistence**: cookies are stored locally, so your login state persists without re-logging in
 
+## Preview
+
+| Before translation | After translation |
+|--------|--------|
+| ![before](https://github.com/lazycomet2026/git-web-app/releases/download/v1.0.0/screenshot-before.png) | ![after](https://github.com/lazycomet2026/git-web-app/releases/download/v1.0.0/screenshot-after.png) |
 ## Download & Install
 
 Download the APK from Releases and install.
