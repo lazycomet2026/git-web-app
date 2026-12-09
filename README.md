@@ -7,6 +7,10 @@ Package Git websites into an APK for in-app access.
 - **Full-screen access**: wraps Git web pages full-screen in the app, with a near-native experience
 - **Built-in translation**: translate page content, powered by the Bilibili model
 - **Local login persistence**: cookies are stored locally, so your login state persists without re-logging in
+- **Multi-IP switching**: multiple IPs built in, auto-picks the fastest to connect — helps with unstable GitHub access in mainland China
+- **Long-press screen center 2s**: toggle translation
+- **Long-press screen center 5s**: open settings
+
 
 ## Preview
 
