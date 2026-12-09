@@ -1,3 +1,5 @@
+[English](README.md) | [简体中文](README_zh.md)
+
 # Git Web App (Full-Screen)
 
 Package Git websites into an APK for in-app access.
