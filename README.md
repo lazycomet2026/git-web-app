@@ -1,2 +1,17 @@
-# git-web-app
-Git 网站全屏应用 - A full-screen web app wrapper for Git websites
+# Git Web App (Full-Screen)
+
+Package Git websites into an APK for in-app access.
+
+## Features
+
+- **Full-screen access**: wraps Git web pages full-screen in the app, with a near-native experience
+- **Built-in translation**: translate page content, powered by the Bilibili model
+- **Local login persistence**: cookies are stored locally, so your login state persists without re-logging in
+
+## Download & Install
+
+Download the APK from Releases and install.
+
+## Version
+
+v1.0.0
